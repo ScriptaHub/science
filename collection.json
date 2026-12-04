@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 2,
+  "bookCount": 19,
+  "books": [
+    {
+      "title": "Albert Einstein: The Man Behind the Equations",
+      "id": "bk-ac47574724644082",
+      "path": "books/albert-einstein-the-man-behind-the-equations/book.json",
+      "sha256": "a047930f7d8217d13a9827bc35e4d1b2ff7e8c30f445a45be997bc781aca9757"
+    },
+    {
+      "title": "Are We Alone? Imagining Life with Aliens",
+      "id": "bk-2512925d3bb944bd",
+      "path": "books/are-we-alone-imagining-life-with-aliens/book.json",
+      "sha256": "4e8dd052a1ea42bb129e95a6822d1140bf7ffe379e70c8c8ae5fd43d4b1323a7"
+    },
+    {
+      "title": "Blockchain and AI: Strategies for Winning Enterprise Customers",
+      "id": "bk-d3a71eebd3534c16",
+      "path": "books/blockchain-and-ai-strategies-for-winning-enterprise-customers/book.json",
+      "sha256": "805abc1765e989d24cac512ce08b68c0b5f0306eb95638d6a2319b8a240b653a"
+    },
+    {
+      "title": "Executable Natural Language",
+      "id": "bk-348128c57a4c4e84",
+      "path": "books/executable-natural-language/book.json",
+      "sha256": "60403df348dcdabbfdfeb3861ff50420dfdd92c247f2dc6901f68f3a2cb82e04"
+    },
+    {
+      "title": "Executable Scientific Intelligence",
+      "id": "bk-4bd29539b9824ee2",
+      "path": "books/executable-scientific-intelligence/book.json",
+      "sha256": "1e61e6d567584e9d11fc467562163a98c767077966a2d6060b469ea6f216853b"
+    },
+    {
+      "title": "Flat Earth Theory: Scientific Rebuttal and Modern Persistence",
+      "id": "bk-b5386aaf74784664",
+      "path": "books/flat-earth-theory-scientific-rebuttal-and-modern-persistence/book.json",
+      "sha256": "f388e32dc2ae4ba53bdd131a4e33878b965a664c6578f2779e9401228c94551e"
+    },
+    {
+      "title": "From Rules, Worlds",
+      "id": "bk-e1f5324308b74ac5",
+      "path": "books/from-rules-worlds/book.json",
+      "sha256": "2133284c93d094fa21f4a766a2b1648b180fecefce39166cccdd59a9a988969f"
+    },
+    {
+      "title": "Inventors & Ideas: For Curious Kids, Big and Small",
+      "id": "bk-f777444b73b94dc0",
+      "path": "books/inventors-ideas-for-curious-kids-big-and-small/book.json",
+      "sha256": "14101c3c71507e567ba3c23579f1c6eed61b43cf73070e14ab44e2f663872d02"
+    },
+    {
+      "title": "Isaac Newton: A Journey in Science",
+      "id": "bk-af202c52bb324811",
+      "path": "books/isaac-newton-a-journey-in-science/book.json",
+      "sha256": "13d95bb7d53986dcd52527679223f18ddead791a33fecae809701024f491fa2f"
+    },
+    {
+      "title": "Limits of Machine Intelligence",
+      "id": "bk-adbbc1dd07be455c",
+      "path": "books/limits-of-machine-intelligence/book.json",
+      "sha256": "f17ab72de5c5d4299b899cb3871e5b2edad2d7c08a4bf7c8bfc282b2b3a7df5a"
+    },
+    {
+      "title": "Machines of Understanding Through Circuits",
+      "id": "bk-629bc39de504437d",
+      "path": "books/machines-of-understanding-through-circuits/book.json",
+      "sha256": "43f4ea748178308e87b26d5193fbc073225e22fadc038c757f16b679348ab860"
+    },
+    {
+      "title": "Mastering Human-Like Writing with AI",
+      "id": "bk-963495d7151d493a",
+      "path": "books/mastering-human-like-writing-with-ai/book.json",
+      "sha256": "1050489464ef740422f57f5fa1f447c154f287d196031e95ef62f19f0ada7712"
+    },
+    {
+      "title": "More Words Than Reality",
+      "id": "bk-a2bd69dde21e44e8",
+      "path": "books/more-words-than-reality/book.json",
+      "sha256": "ecf99fa6663022b94f0af09aed362e555bb20c450b7330f897c3df66e9c742dc"
+    },
+    {
+      "title": "Novelty That Resembles the Past",
+      "id": "bk-926696710fa5435d",
+      "path": "books/novelty-that-resembles-the-past/book.json",
+      "sha256": "1a8dc6e271dfc7c6b461f2cd1fce1d45baf6d0783263b2dd47325a4c9c1937c7"
+    },
+    {
+      "title": "The Future of Research Infrastructure",
+      "id": "bk-8b99cea752394379",
+      "path": "books/the-future-of-research-infrastructure/book.json",
+      "sha256": "80aecc3508ddf0e605accc1616ac6bbf6d08e85956257d496a2d268c6d5f9527"
+    },
+    {
+      "title": "The Genius of the Renaissance: Leonardo da Vinci",
+      "id": "bk-59eb6dcb503746d1",
+      "path": "books/the-genius-of-the-renaissance-leonardo-da-vinci/book.json",
+      "sha256": "ca187dcfb2fa3fe880683dec3aee75a2a05c5db9e6f6e445a38b6abe18ee7050"
+    },
+    {
+      "title": "The Invention of the Internet: A Comprehensive Overview",
+      "id": "bk-321c0871ad054b91",
+      "path": "books/the-invention-of-the-internet-a-comprehensive-overview/book.json",
+      "sha256": "9863b94c35407e5cce358c77debfcb4beab0dbb59d59adb0672f74ed5c9258a7"
+    },
+    {
+      "title": "The Living Research Book",
+      "id": "bk-dcd5a7623f6b438d",
+      "path": "books/the-living-research-book/book.json",
+      "sha256": "5ebeef46be236714951f9f84bbe9a718a17698faf9f4e1ce397a6b7f1cb8262d"
+    },
+    {
+      "title": "Vector-Symbolic Intelligence in Practice",
+      "id": "bk-3e2eb188d69142d8",
+      "path": "books/vector-symbolic-intelligence-in-practice/book.json",
+      "sha256": "7131a1203fc16fd84031da63fa92b5c1f0217c7fee42d1f892280b3d326f094a"
+    }
+  ]
+}
